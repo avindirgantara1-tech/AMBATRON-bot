@@ -1,0 +1,52 @@
+{
+  "allowedGroups": [
+    "120363409060548281@g.us",
+    "120363409996896137@g.us"
+  ],
+  "groups": {
+    "120363409060548281@g.us": {
+      "welcome": true,
+      "goodbye": true,
+      "antilink": false,
+      "antispam": false,
+      "anticall": true,
+      "adminOnly": true,
+      "welcomeMessage": null,
+      "goodbyeMessage": null,
+      "antitoxic": true,
+      "prayerReminder": true,
+      "prayerCity": null,
+      "prayerCountry": null,
+      "anticallvideo": true,
+      "customToxicWords": [
+        "kwontol"
+      ]
+    },
+    "120363409996896137@g.us": {
+      "welcome": true,
+      "goodbye": true,
+      "antilink": true,
+      "antispam": true,
+      "anticall": true,
+      "adminOnly": true,
+      "welcomeMessage": "Hallo👋 {user} ↷✦; 𝑾𝑬𝑳𝑪𝑶𝑴𝑬 𝑻𝑶 𝑴𝑰𝑫𝑵𝑰𝑮𝑯𝑻 𝑻𝑨𝑳𝑲𝑺❞\n\n|👩‍👦‍👦𝑁𝐴𝑀𝐴:\n|✈️𝐴𝑆𝐾𝑂𝑇:\n|⌚𝑈𝑀𝑈𝑅:\n|⚖️𝐺𝐸𝑁𝐷𝐸𝑅:\n\n🚩𝑺𝑨𝑳𝑲𝑬𝑵 𝑱𝑨𝑵𝑳𝑼𝑷 𝑩𝑨𝑪𝑨 𝑹𝑼𝑳𝑬𝑺 🚩",
+      "goodbyeMessage": "Selamat Tinggal 🙌 {user} maaf jika ada perkataan atau perlakuan yang tidak mengenakkan dari member atau admin midnight talks kami segenap mengucapkan mohon maaf🙏",
+      "antitoxic": true,
+      "prayerReminder": true,
+      "prayerCity": null,
+      "prayerCountry": null,
+      "anticallvideo": true,
+      "customToxicWords": [
+        "kintil"
+      ]
+    }
+  },
+  "warnings": {
+    "120363409996896137@g.us": {
+      "9423812558999@lid": 3
+    }
+  },
+  "owners": [
+    "6289515697388@s.whatsapp.net"
+  ]
+}
